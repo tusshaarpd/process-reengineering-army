@@ -1,0 +1,14 @@
+{
+  "name": "process-reengineering-army",
+  "owner": {
+    "name": "Tushar Prasad",
+    "url": "https://github.com/tusshaarpd"
+  },
+  "plugins": [
+    {
+      "name": "process-reengineering-army",
+      "source": "./",
+      "description": "Process discovery, analyst, redesigner, automation architect, change lead and review agents plus the /reengineer orchestrator."
+    }
+  ]
+}

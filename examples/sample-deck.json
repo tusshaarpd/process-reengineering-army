@@ -1,0 +1,343 @@
+{
+  "meta": {
+    "footer": "Kestrel Retail (fictional example)",
+    "confidentiality": "Illustrative example with made-up data. Not a real company."
+  },
+  "slides": [
+    {
+      "type": "title",
+      "title": "Invoice processing re-engineered: 11 days to 3, and 27 FTE of capacity freed",
+      "subtitle": "Procure-to-pay process redesign - business case for steering committee",
+      "date": "Steering committee"
+    },
+    {
+      "type": "exec_summary",
+      "tracker": "Executive summary",
+      "sticker": "Illustrative",
+      "title": "Removing waits and rework, not adding bots, delivers most of the value; payback is about 11 months",
+      "governing_thought": "Invoices spend 52% of their life waiting for approval; fix approvals and data capture, then automate matching",
+      "points": [
+        {
+          "headline": "Only 38% of 240,000 invoices follow the standard path",
+          "support": [
+            "Median cycle time 11 days, p90 28 days",
+            "First-pass yield 62%: PO mismatches drive most rework"
+          ]
+        },
+        {
+          "headline": "Four changes cut effort from 42 to 15 FTE",
+          "support": [
+            "Drop approvals for PO-backed invoices within tolerance",
+            "E-invoicing at source, automatic three-way match, exception triage queue"
+          ]
+        },
+        {
+          "headline": "Cycle time falls to 3 days; early-payment discounts rise from 8% to 35% captured",
+          "support": [
+            "Cost per invoice from 140 to 55 rupees",
+            "Controls improve: duplicate and segregation-of-duties checks run on every invoice"
+          ]
+        },
+        {
+          "headline": "2.4 Cr one-off cost, about 2.6 Cr a year of benefit",
+          "support": [
+            "Benefit counts only once freed capacity is redeployed or not backfilled",
+            "Pilot on one business unit for 8 weeks before rollout"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "chart",
+      "tracker": "Diagnosis",
+      "sticker": "Illustrative",
+      "title": "Invoices spend more than half their life waiting for approval, not being worked on",
+      "chart": "bar",
+      "unit": "Share of total cycle time, %, 240,000 invoices",
+      "number_format": "0\"%\"",
+      "categories": [
+        "Waiting for approval",
+        "Resolving PO mismatches",
+        "Manual data entry",
+        "Matching",
+        "Payment run"
+      ],
+      "series": [
+        {
+          "name": "Share of cycle time",
+          "values": [
+            52,
+            24,
+            14,
+            6,
+            4
+          ]
+        }
+      ],
+      "highlight": [
+        0,
+        1
+      ],
+      "source": "Illustrative example data; process mining of 12 months of event logs",
+      "takeaways": [
+        "**76%** of cycle time is waiting and rework",
+        "Value-add time is under 10%",
+        "Approvals are required even when PO, receipt and invoice match"
+      ]
+    },
+    {
+      "type": "issue_tree",
+      "tracker": "Diagnosis | Root causes",
+      "title": "Four root causes explain most of the delay; all are policy or data problems, not people problems",
+      "root": "Why does an invoice take 11 days?",
+      "branches": [
+        {
+          "text": "Unneeded approvals",
+          "status": "confirmed",
+          "children": [
+            {
+              "text": "Policy requires approval on every invoice",
+              "status": "confirmed"
+            },
+            {
+              "text": "Approvers batch work weekly",
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "text": "Poor data at source",
+          "status": "confirmed",
+          "children": [
+            {
+              "text": "Paper and PDF invoices re-keyed",
+              "status": "confirmed"
+            },
+            {
+              "text": "Suppliers quote no PO number on 30% of invoices",
+              "status": "confirmed"
+            }
+          ]
+        },
+        {
+          "text": "Mismatch handling",
+          "status": "partly",
+          "children": [
+            {
+              "text": "Price tolerances set at zero",
+              "status": "confirmed"
+            },
+            {
+              "text": "Goods receipts posted late",
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "text": "Capacity",
+          "status": "rejected",
+          "children": [
+            {
+              "text": "Team is understaffed",
+              "status": "rejected"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "waterfall",
+      "tracker": "Value",
+      "sticker": "Illustrative",
+      "title": "Redesign before automation: the first two changes free more capacity than the bots",
+      "unit": "Effort, FTE",
+      "source": "Illustrative example data; effort model from touch times and volumes",
+      "items": [
+        {
+          "label": "Today",
+          "value": 42,
+          "total": true
+        },
+        {
+          "label": "Remove approvals",
+          "value": -6
+        },
+        {
+          "label": "E-invoicing",
+          "value": -9
+        },
+        {
+          "label": "Auto 3-way match",
+          "value": -8
+        },
+        {
+          "label": "Exception triage",
+          "value": -4
+        },
+        {
+          "label": "Target",
+          "value": 15,
+          "total": true
+        }
+      ],
+      "takeaways": [
+        "27 FTE of capacity freed (64%)",
+        "Approval and e-invoicing changes: 15 FTE",
+        "Redeploy to supplier onboarding and spend analytics"
+      ],
+      "good_direction": "down"
+    },
+    {
+      "type": "table",
+      "tracker": "Value | KPIs",
+      "sticker": "Illustrative",
+      "title": "Every headline KPI improves, and controls get stronger, not weaker",
+      "headers": [
+        "KPI",
+        "Baseline",
+        "Target",
+        "Change"
+      ],
+      "rows": [
+        [
+          "Cycle time (median)",
+          "11 days",
+          "3 days",
+          "-73%"
+        ],
+        [
+          "Touch time per invoice",
+          "19 min",
+          "7 min",
+          "-63%"
+        ],
+        [
+          "First-pass yield",
+          "62%",
+          "88%",
+          "+26 pts"
+        ],
+        [
+          "Cost per invoice",
+          "140 rupees",
+          "55 rupees",
+          "-61%"
+        ],
+        [
+          "Early-payment discounts captured",
+          "8%",
+          "35%",
+          "+27 pts"
+        ],
+        [
+          "Invoices checked for duplicates",
+          "Sample",
+          "100%",
+          "Full coverage"
+        ]
+      ],
+      "col_widths": [
+        3,
+        1.6,
+        1.6,
+        1.6
+      ],
+      "source": "Illustrative example data; baseline from process mining, targets from the to-be design"
+    },
+    {
+      "type": "roadmap",
+      "tracker": "Implementation",
+      "title": "Policy and quick wins first, then e-invoicing and matching, then scale",
+      "phases": [
+        "0-2 months",
+        "2-4 months",
+        "4-8 months",
+        "8-12 months"
+      ],
+      "workstreams": [
+        {
+          "name": "Policy",
+          "items": [
+            {
+              "text": "Approval and tolerance policy change",
+              "start": 0,
+              "end": 0,
+              "milestone": true
+            }
+          ]
+        },
+        {
+          "name": "Data capture",
+          "items": [
+            {
+              "text": "Supplier e-invoicing onboarding (top 200)",
+              "start": 1,
+              "end": 2
+            },
+            {
+              "text": "Long tail via portal",
+              "start": 3,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "name": "Automation",
+          "items": [
+            {
+              "text": "Auto three-way match",
+              "start": 1,
+              "end": 2
+            },
+            {
+              "text": "Exception triage queue",
+              "start": 2,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "name": "People",
+          "items": [
+            {
+              "text": "Pilot: one business unit, 8 weeks",
+              "start": 0,
+              "end": 1,
+              "milestone": true
+            },
+            {
+              "text": "Redeployment and training",
+              "start": 2,
+              "end": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bullets",
+      "tracker": "Decisions",
+      "title": "We ask the steering committee for three decisions",
+      "bullets": [
+        {
+          "text": "**Approve** the new approval policy: no approval for PO-backed invoices within 2% price tolerance",
+          "sub": [
+            "Owner: CFO. Risk covered by automated match and monthly review"
+          ]
+        },
+        {
+          "text": "**Fund** the 2.4 Cr programme with a gate after the 8-week pilot",
+          "sub": [
+            "Go-live of rollout only if pilot hits 5-day cycle time and 80% first-pass yield"
+          ]
+        },
+        {
+          "text": "**Commit** to redeploying freed capacity, with no backfill of leavers",
+          "sub": [
+            "Owner: CHRO and CFO"
+          ]
+        }
+      ]
+    }
+  ]
+}

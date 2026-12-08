@@ -1,0 +1,22 @@
+{
+  "name": "process-reengineering-army",
+  "version": "1.0.0",
+  "description": "Six Claude Code agents that re-engineer a business process end to end: process discovery and mining, root-cause analyst, clean-sheet redesigner, automation and AI architect, change lead, and a business-case review with an executive deck, orchestrated by /reengineer with human gates.",
+  "author": {
+    "name": "Tushar Prasad",
+    "url": "https://github.com/tusshaarpd"
+  },
+  "homepage": "https://github.com/tusshaarpd/process-reengineering-army",
+  "repository": "https://github.com/tusshaarpd/process-reengineering-army",
+  "license": "MIT",
+  "keywords": [
+    "bpr",
+    "process-reengineering",
+    "process-mining",
+    "automation",
+    "lean",
+    "agents",
+    "claude-code",
+    "operations"
+  ]
+}
